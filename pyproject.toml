@@ -1,0 +1,16 @@
+[project]
+name = "forecasting-timeseries"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "ipykernel",
+    "kaleido",
+    "nbformat>=4.2.0",
+    "numpy",
+    "pandas>=2.2",
+    "plotly",
+    "scikit-learn",
+    "statsmodels",
+    "torch",
+    "tzdata",
+]

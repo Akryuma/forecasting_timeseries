@@ -1,0 +1,1 @@
+VALID_INTERVALS = ["m1", "m5", "m30", "h1", "d1", "tick"]
